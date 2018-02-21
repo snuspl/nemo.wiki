@@ -1,8 +1,8 @@
-# Guideline on writing BEAM programs for Vortex
+# Guideline on writing BEAM programs for Nemo
 
 ### LoopVertex
 
-Unlike usual BEAM programs, Vortex has a special vertex for handling loops, to determine termination and to provide loop optimizations. In order to use this functionality, the BEAM application developer must wrap the transforms inside a loop with a single composite transform that extends Vortex's `LoopCompositeTransform` class. Examples can be found in the `AlternatingLeastSquare` and `MultinomialLogisticRegression` examples.
+Unlike usual BEAM programs, Nemo has a special vertex for handling loops, to determine termination and to provide loop optimizations. In order to use this functionality, the BEAM application developer must wrap the transforms inside a loop with a single composite transform that extends Nemo's `LoopCompositeTransform` class. Examples can be found in the `AlternatingLeastSquare` and `MultinomialLogisticRegression` examples.
 
 ### Default types that BEAM codecs support
 
